@@ -31,7 +31,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 依赖项
 
-- `jq` - JSON 解析器（预期路径：`/usr/local/bin/jq`）
+- `jq` - JSON 解析器（脚本用 `command -v jq` 从 PATH 自动查找，需可用）
 - 标准 Unix 工具（awk、sed、printf、git）
 - Bash shell
 

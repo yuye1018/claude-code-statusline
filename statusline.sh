@@ -18,7 +18,7 @@ fmt() {
   esac
 }
 
-JQ=/usr/local/bin/jq
+JQ=$(command -v jq) || { printf 'statusline: jq not found in PATH\n' >&2; exit 1; }
 
 model=$(printf '%s' "$input" | $JQ -r '.model.display_name // .model.id // "Unknown model"')
 used=$(printf '%s' "$input" | $JQ -r '.context_window.used_percentage // 0')
